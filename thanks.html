@@ -11,13 +11,23 @@
 
     <link rel="stylesheet" href="styles.css">
     <style>
-        .thank-you-icon {
-            font-size: 3rem;
-            margin-bottom: 1rem;
+        .thank-you-logo {
+            width: 90px;
+            margin-bottom: 1.75rem;
         }
+        .thank-you-logo img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        /* Gotu ships in one weight only; 700 makes the browser embolden it */
         .thank-you-title {
-            font-family: var(--font-display);
-            font-size: clamp(1.5rem, 5vw, 2.5rem);
+            font-family: 'Gotu', var(--font-display);
+            font-weight: 700;
+            font-size: clamp(1.4rem, 4.5vw, 2.2rem);
+            -webkit-text-stroke: 0.6px currentColor;
+            letter-spacing: 0.04em;
+            line-height: 1.25;
             color: var(--charcoal);
             text-transform: uppercase;
             margin-bottom: 1rem;
@@ -106,19 +116,17 @@
         <div class="bg-gradient"></div>
 
         <main class="main-content">
-            <div class="logo-icon">
-                <img src="assets/images/logo-ring.png" alt="Powerful Intention">
+            <div class="thank-you-logo">
+                <img src="assets/images/pi-ring-logo-mauve.svg" alt="Powerful Intention">
             </div>
 
-            <div class="thank-you-icon">✨</div>
-
-            <h1 class="thank-you-title">Thank You for Being Here</h1>
+            <h1 class="thank-you-title">Thank You for Being Here.</h1>
 
             <p class="thank-you-message">
-                You're on the list! We'll let you know as soon as we launch.
+                Almost there. Check your inbox and click the confirm button.
             </p>
             <p class="thank-you-message">
-                Something sacred is on its way.
+                If you don't see the email in a few minutes, check your promotions or spam folder.
             </p>
 
             <div class="thank-you-divider">

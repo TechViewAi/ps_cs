@@ -460,15 +460,24 @@
     color: var(--mauve);
 }
 
+.modal-logo {
+    display: block;
+    width: 64px;
+    height: auto;
+    margin: 0 auto 20px;
+}
+
+/* Gotu ships in one weight only; 700 makes the browser embolden it */
 .modal-heading {
-    font-family: var(--font-display);
-    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    font-family: 'Gotu', var(--font-display);
+    font-size: clamp(1.3rem, 3vw, 1.7rem);
     text-transform: uppercase;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.25;
+    font-weight: 700;
     margin-bottom: 24px;
     color: var(--charcoal);
+    -webkit-text-stroke: 0.6px currentColor;
 }
 
 .modal-text {
@@ -641,7 +650,11 @@
     }
 
     .modal-heading {
-        font-size: 1.5rem;
+        font-size: 1.25rem;
+    }
+
+    .modal-logo {
+        width: 52px;
     }
 
     .modal-text {
